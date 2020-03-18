@@ -15,6 +15,7 @@ Langkah 2: Memasang nodeJs.
 
 Langkah 3: cek instalasi nodeJs dengan cara membuka cmd lalu ketik npm -v 
 ![image](https://user-images.githubusercontent.com/62318131/76928020-e9240080-6912-11ea-93e5-2cacfe097d8c.png)
+
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
 
 
