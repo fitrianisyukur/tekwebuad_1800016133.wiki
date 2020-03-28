@@ -46,9 +46,13 @@ Perlu di perhatikan di atas tertulis compiled successfully, ini tidak boleh ditu
 14. Perlu di ketahui angular memiliki 3 atau 2 struktur yang utama. Yang pertama adalah app.module ini adalah struktur yg paling penting di dalam angular, dan yang kedua adalah app.component
 ![image](https://user-images.githubusercontent.com/62318131/77820024-d0d19400-7111-11ea-8a83-947618da7efc.png)
 
-15.
+15. kemudian kita membuka aplikasi sublime untuk membuat file html. untuk lebih jelasnya dapat di lihat gambar di bawah ini.
+![image](https://user-images.githubusercontent.com/62318131/77820459-15aafa00-7115-11ea-9adc-db1bf7ea6b9e.png)
+
+
 ![image](https://user-images.githubusercontent.com/62318131/77820028-d9c26580-7111-11ea-884e-c09904236018.png)
 ![image](https://user-images.githubusercontent.com/62318131/77820030-de871980-7111-11ea-85d6-253c850f9b49.png)
+
 
 
 
