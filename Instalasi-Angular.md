@@ -1,5 +1,7 @@
 Nama: Fitriani Syukur 
 Nim: 1800016133
+kelas praktikum tekweb lanjut: D
+kelas teori: C
 
 Berikut ini adalah langkah-langkah menginstal angular melalu cmd dan langkah-langkah mengupload file ke dalam github:
 1. membuka cmd, kemudian ketik npm install -g @angular/cli
@@ -54,6 +56,12 @@ Perlu di perhatikan di atas tertulis compiled successfully, ini tidak boleh ditu
 
 17. setelah itu kita akan mengunggah file-file yang telah kita buat ke github menggunakan git. untuk proses lebih detailnya dapat di lihat pada gambar di bawah ini. 
 ![image](https://user-images.githubusercontent.com/62318131/77820853-f792c900-7117-11ea-92fc-8b79347cbdbd.png)
+![image](https://user-images.githubusercontent.com/62318131/77822957-eb176c00-7129-11ea-9dcd-0d4713b45961.png)
+![image](https://user-images.githubusercontent.com/62318131/77822960-f4a0d400-7129-11ea-9c54-1ceaeb6e3a04.png)
+
+18. jika berhasil maka tampilan pada github-nya akan seperti pada gambar di bawah ini.
+![image](https://user-images.githubusercontent.com/62318131/77822968-0d10ee80-712a-11ea-96f2-0e112921b9df.png)
+
 
 
 
