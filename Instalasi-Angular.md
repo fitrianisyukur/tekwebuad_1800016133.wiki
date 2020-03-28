@@ -49,7 +49,10 @@ Perlu di perhatikan di atas tertulis compiled successfully, ini tidak boleh ditu
 15. kemudian kita membuka aplikasi sublime untuk membuat file html. untuk lebih jelasnya dapat di lihat gambar di bawah ini.
 ![image](https://user-images.githubusercontent.com/62318131/77820459-15aafa00-7115-11ea-9adc-db1bf7ea6b9e.png)
 
+16. berikut ini adalah tampilan dari file html.
+![image](https://user-images.githubusercontent.com/62318131/77820550-a71a6c00-7115-11ea-8517-3fcf3d54cb0e.png)
 
+17. 
 ![image](https://user-images.githubusercontent.com/62318131/77820028-d9c26580-7111-11ea-884e-c09904236018.png)
 ![image](https://user-images.githubusercontent.com/62318131/77820030-de871980-7111-11ea-85d6-253c850f9b49.png)
 
